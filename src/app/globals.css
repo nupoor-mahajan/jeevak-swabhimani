@@ -1,8 +1,22 @@
 @import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F5F5DC;
+  --foreground: #000000;
+}
+
+body {
+  background-color: #F5F5DC !important;
+  color: #000000;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ensure images don't look muddy on beige */
+img {
+  mix-blend-mode: multiply;
 }
 
 @theme inline {
